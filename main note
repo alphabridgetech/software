@@ -408,5 +408,41 @@ crond: USER librenms pid 4175 cmd php /opt/librenms/artisan schedule:run --no-an
 
 
 
+port ip assign cmd
+
+Switch_config#
+Switch_config#vlan 123
+Switch_config_vlan123#
+Switch_config_vlan123#exi
+Switch_config#exit
+Switch#2025 Jan  1 04:25:32 %SYS-6-CONFIG: Configured from console 0 by admin
+ 
+Switch#
+Switch#
+Switch#config 
+Switch_config#
+Switch_config#
+Switch_config#
+Switch_config#interface vlAN 123
+Switch_config_v123#
+Switch_config_v123#
+Switch_config_v123#2025 Jan  1 04:25:41 %LINE-5-UPDOWN: Line on Interface VLAN123, changed state to up
+ip address 10.10.2.1 255.255.255.0
+Switch_config_v123#
+Switch_config_v123#
+Switch_config_v123#
+Switch_config_v123#
+Switch_config_v123#exit
+Switch_config#
+Switch_config#
+Switch_config#
+Switch_config#interface gigaEthernet 0/4
+Switch_config_g0/4#
+Switch_config_g0/4#
+Switch_config_g0/4#switchport pvid 123
+Switch_config_g0/4#switchport mode access 
+Switch_config_g0/4#
+CTRL-A Z for help | 9600 8N1 | NOR | Minicom 2.9 | VT102 | Offline | ttyUSB0                                   
+
 
 
