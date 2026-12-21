@@ -1,0 +1,17 @@
+{
+    "data": {
+        "product": "Telequill NMS",
+        "domain": "*",
+        "server_ip": "*",
+        "mac_address": null,
+        "expiry": "2027-12-21",
+        "max_users": null,
+        "max_devices": null,
+        "model_limits": null,
+        "license_key": "FNYV-AJ74-8RHB",
+        "client_name": "lab",
+        "client_company": "alphabridge",
+        "client_email": "lab@alphabridge.com"
+    },
+    "signature": "Wx95LPg4fkUJNjXldBSrcK8p1sJFyDyrCJoz\/OxH1yWzurXR7NTjQfOoYcKImonrkzAGmdFITGvCudrqUcBr8n9xutH1F1e4iOzYXz\/Shn3gmRJGQyOHm6KZjoBuPaioCmrTXXIH0L9NLPguAaqbd6cX+XgRvDhuIz8lEXie3421vyRob5uUeSL9wM7r+h1On0AgV6IBvfQMHVveMTTau1TRMNuuvNNQKwNeBMM3A0yNXKC6Hg4Dll0JpdnC4FgDJilazHnvjczPFXKq6QG7E4aGfRnx67wF418LhfEpMtGBc8TTGyoVICYNB01oHMThDkDI46ibVFegNQR4GTUjiA=="
+}
