@@ -1,0 +1,5 @@
+for cli access
+root@AlphaBridge:~# cd /etc/clish/aboss
+root@AlphaBridge:~#ls 
+root@AlphaBridge:~#aboss.xml
+root@AlphaBridge:~#clish -x /etc/clish/aboss/
